@@ -1,6 +1,7 @@
 # 这是第一个一级标题
 
 ## 这是第一个二级标题
+![Mona the Octocat](https://raw.githubusercontent.com/gitcn-org/communicate-using-markdown/main/.github/steps/myrepo/original.png)
 ## 这是第二个二级标题
 
 - 无需标题1
