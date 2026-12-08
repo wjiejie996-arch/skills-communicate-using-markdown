@@ -16,3 +16,24 @@
 - [ ] 查看[Github Blog](https://github.blog/) 获取选题灵感
 - [ ] 学习[Github Pages](https://skills.github.com/#first-day-on-github) 的使用方法
 - [ ] 将我的第一篇博客转换成网页形式
+```c++
+#include<iostream>
+using namespace std;
+int main()
+{
+  cout<<"hello world!"<<endl;
+
+  return 0;
+}
+
+```
+```bash
+git clone https://github.com/skills/communicate-using-markdown
+```
+js代码如下：
+```js
+var myVar = "Hello, world!";
+```
+```bash
+ffmpeg -i input.mp4 -vf "negate,hue=h=180,eq=contrast=1.2:saturation=1.1" output.mp4
+```
