@@ -3,6 +3,7 @@
 ## 这是第一个二级标题
 ![Mona the Octocat](https://raw.githubusercontent.com/gitcn-org/communicate-using-markdown/main/.github/steps/myrepo/original.png)
 ## 这是第二个二级标题
+![Mona the Octocat](https://octodex.github.com/images/original.png)
 
 - 无需标题1
 - 无需标题2
